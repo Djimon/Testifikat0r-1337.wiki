@@ -21,6 +21,7 @@ Startwerte: Teilungsrate, Größe bei Teilung, Massewachstum, Geschwindigkeit, M
 optimaler lebensraum: temperatur, Druck, h20-Anteil
 
 veränderbare Werte:
+
     - Aggressivität + Nahrungsgrundlage 
     - Geschwindigkeit
     - Gruppendynamik/Einzelgänger
