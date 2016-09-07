@@ -1,8 +1,10 @@
 # Growth – Concept Overview #
 
-Plattform: PC/Online
-Zielgruppe: Evolutionsinteressierte Jugendliche und Erwachsene,  Casual- und Competitive-Gamer im Alter zwischen 12 und 40 Jahren.
-Genre: Simulation-Strategie
+**Plattform:** PC/Online
+
+**Zielgruppe:** Evolutionsinteressierte Jugendliche und Erwachsene,  Casual- und Competitive-Gamer im Alter zwischen 12 und 40 Jahren.
+
+**Genre:** Simulation-Strategie
 
 ### Game Summary ###
 „Survival of the Fittest“ - der Grundsatz einer jeden Evolution. Der Spieler übernimmt die Kontrolle über die Entwicklung eines Einzellers und führt ihn durch die unterschiedlichen Stufen der Evolution. Als neue Spezies in der Ursuppe sucht die Zelle Nahrung und vermehrt sich. Mit jedem Zyklus gewinnt sie Evolutionspunkte, die sie in ihre eigene Fitness stecken kann. So muss man sich an Umwelteinflüsse anpassen und entscheidet sich für einen Überlebensstil. Durch Mutation oder genetische Artefakte kann die Zelle neue Fähigkeiten erlangen und sammeln. Denn schon bald tauchen andere Zellen auf, die mit ihr in Konkurrenz treten. Neben dem zufälligen Wechsel der Umwelt, muss sich die neue Spezies vor Feinden Schützen oder selbst zur aggressiven Zelle werden. Wie auch in der Natur können sich Zellkolonien auch trennen und verschiedenartig Weiterentwickeln, sodass der Spieler ab einem gewissen Zeitpunkt auswählen muss, mit welcher Zelllinie er weiterspielt; die anderen werden automatisch zu KI - Konkurrenten. Schließlich ist es das Ziel jeder Spezies seinen Fitness-Level so gut wie möglich zu steigern, ohne jedoch die Fähigkeit zu verlieren sich anpassen zu können. So können die Spieler im fortgeschrittenen Stadium ihre Stämme in einer offenen Welt mit neuen Artefakten und Umwelteinflüssen gegeneinander antreten lassen.
