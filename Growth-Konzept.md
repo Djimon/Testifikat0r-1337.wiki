@@ -23,6 +23,8 @@ Das Spiel besteht aus 3 Kern-Phase in denen jeweils spezifische Eigenschaften f�
 
 
 #### Vergleichbare Produkte ####
+ ●	Agar.io
+
  ●	Spore
 
  ●	Plague Inc.
