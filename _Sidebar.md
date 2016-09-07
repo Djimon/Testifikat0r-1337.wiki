@@ -3,7 +3,7 @@
     - [Story](https://github.com/Djimon/Testifikat0r-1337/wiki/Growth---Story)
     - [GamePlay](https://github.com/Djimon/Testifikat0r-1337/wiki/Growth-Gameplay)
     - [Art](https://github.com/Djimon/Testifikat0r-1337/wiki/Growth-Art)
- - Twinflame (Arbeitstitel)
-    - Story
-    - GamePlay
-    - Art
+ - [Twinflame (Arbeitstitel)](https://github.com/Djimon/Testifikat0r-1337/wiki/Twinflame)
+    - [Story](https://github.com/Djimon/Testifikat0r-1337/wiki/Twinflame-Story)
+    - [GamePlay](https://github.com/Djimon/Testifikat0r-1337/wiki/Twinflame-Gameplay)
+    - [Art](https://github.com/Djimon/Testifikat0r-1337/wiki/Twinflame-Art)
