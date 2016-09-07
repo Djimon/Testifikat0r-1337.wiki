@@ -50,6 +50,7 @@
 
 ### Endgame ###
 - um das Spiel zu "gewinnen" brauchst du mind 10 Spheren, die die Welt wieder aubauen/bevölkern
+- ist die Siegbedingung nicht erfüllt: die Welten verblassen und hören auf zu existieren: 0 Punkte
 - am Ende gehen folgende Statistiken in die Wertung ein:
    - Zeit (Geschwindigkeit)
    - gerettete Spheren : verdorbene Spheren
