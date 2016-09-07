@@ -27,9 +27,9 @@
 
 ## Illusion der persistenten Welt ##
 
-- es gibt Chekcpoints
-- an jedem Checkpoint kann gewechselt werden
-- checkpoint erreicht: pausieren, einblenden der karte und darüber einer Abschnitts-statistik:
+- es gibt kleine und große Chekcpoints
+- an jedem kleinen Checkpoint kann gewechselt werden
+- sobald ein großer checkpoint erreicht: Spiel pausieren, einblenden der karte und darüber einer Abschnitts-statistik:
    - gute Welt: Spheren eingesammelt/ Spheren verdorben/ Spheren getötet
    - böse Welt: Gegner getötet, Spheren verdorben
    - auf beiden: hübsche Grafik, die das aktuelle Kraftverhältnis Gut/Böse visualisiert
