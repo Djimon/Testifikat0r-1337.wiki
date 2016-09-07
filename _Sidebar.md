@@ -1,5 +1,6 @@
 # [Idea-Stub](https://github.com/Djimon/Testifikat0r-1337/wiki)
  - [Growth (Arbeitstitel)](https://github.com/Djimon/Testifikat0r-1337/wiki/Growth)
+    - [Konzept-Overview](https://github.com/Djimon/Testifikat0r-1337/wiki/Growth-Konzept)
     - [Story](https://github.com/Djimon/Testifikat0r-1337/wiki/Growth---Story)
     - [GamePlay](https://github.com/Djimon/Testifikat0r-1337/wiki/Growth-Gameplay)
     - [Art](https://github.com/Djimon/Testifikat0r-1337/wiki/Growth-Art)
