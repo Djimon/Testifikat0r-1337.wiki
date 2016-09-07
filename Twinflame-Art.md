@@ -27,7 +27,7 @@
 
 - je nachdem wie viele Begleiter er schon gesammelt hat, schwärmen kleine Partikel um den Charakter herum.
 
-## NPCs/Begleiter ##
+## Begleiter/NPCs ##
 
 - Elemente in verschiedenen Spheren-Formen/Farben (evtl acuh feenwesen oder so)
 - süß, hilflos, ästhetisch
