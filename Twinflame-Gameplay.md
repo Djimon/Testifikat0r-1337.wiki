@@ -37,4 +37,20 @@
 - vorwärts geht's dann in das neue Gebiet weiter 
 - will man zurück: schatten oder "bgerissen" und Einbelndung: "keine Reisen durch die Zeit" oder so
 
+## Endschlacht ##
 
+- du musst die Säulen zerstören, in denen die verdorbenen Spheren eingesperrt sind.
+- durch die Säulen kann sich der Fürst heilen
+- in der Nähe jeder Säule entsteht ein Portal,das verschwindet wenn x Gegner getötet werden
+    - Gegneranzahl abhängig davon, wieviel % in der Unterwelt getötet wurden +x je schwierigkeitsgrad
+- der Hexenkönig spawnt immer 4 Wächter, die man ingorieren kann, die aber schaden austeilen
+    - wenn wenger als 4 Wächter, spawnt er alle x (10) sek einen neuen
+- Du hast einen pool an Spheren, die du auf deinem Weg gesammelt hast, diese heilen dich, sobald du unter 25% HP fällst (dabie opfert sich eine Sphere)
+- ist der Hexenmeister besiegt, kann man noch vereinzelte Spheren in verstecken finden, um das Spielziel zu erreichen (leicht-modus) hier ien Coutndow von 60 sek - danach ist schluss
+
+### Endgame ###
+- um das Spiel zu "gewinnen" brauchst du mind 10 Spheren, die die Welt wieder aubauen/bevölkern
+- am Ende gehen folgende Statistiken in die Wertung ein:
+   - Zeit (Geschwindigkeit)
+   - gerettete Spheren : verdorbene Spheren
+   - abzeichen für "Balanciert", "überwiegend unten", "überwigend oben"
