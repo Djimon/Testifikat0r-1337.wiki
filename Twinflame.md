@@ -2,5 +2,7 @@
 
 Als Markt-test ein mobile-clicker-gamer mit selber story
 2 Dimensionen: 
-        - 1 grüne wiese, blumen, beautiful blur, keine bäume; Fieser Hexer, verscuht welt zu erobern, du musst Leute informieren und später zu dne Waffen aufrufen
-        - 1 einöde, dunkel, brutal, blutig, mystisch; dunkle Armme wächst stetig, sofern sie nciht dezimiert wird.
+
+      - 1 grüne wiese, blumen, beautiful blur, keine bäume; Fieser Hexer, verscuht welt zu erobern, du musst Leute informieren und später zu dne Waffen aufrufen
+
+      - 1 einöde, dunkel, brutal, blutig, mystisch; dunkle Armme wächst stetig, sofern sie nciht dezimiert wird.
