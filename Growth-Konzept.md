@@ -11,12 +11,19 @@ Genre: Simulation-Strategie
 Das Spiel besteht aus 3 Kern-Phase in denen jeweils spezifische Eigenschaften für die Entwicklungstufe trainiert und ausgebildet werden. Hierfür Kann der Spieler anhand stufenloser Regler die Werte entsprechend seiner verfügbaren DNA-Punkte verändern. Der Übergang in eine höhere Entwicklungsform geschieht durch automatisches Skallieren (Sicht und Aktionsraum werden erweitert) der Weltkarte. In der 3. Phase geht es vor Allem um den Ausbau und die Anpassung der Gewinn-Strategie (aggressiv, defensiv, angepasst, balanciert) in direkter Konkurrenz mit anderen Zellfamilien. Danach kann man die letzte Skallierungsstufe eigenständig auslösen, um in der offenen Welt zu landen. Der Spieler kann zu verschiedenen Zeiten die Bewegung seiner Zellen mithilfe von Lockstoffen beeinflussen, sobald Chemotaxis erlernt wurde. Fertigkeiten werden durch zufällige Funde von DNA-Relikten oder Erreichen einer gewissen Fitness freigeschaltet. Sammel-Erfolge und versteckte Features sorgen für Abwechslung neben dem Haupt-Gameplay.  
 
 ### Unique Selling Points ###
-●	Herausbildung verschiedener Schwärme - Spieler muss sich entscheiden
-●	Nachahmung des natürlichen Evolutionsprozess mit wissenschafl. Präzision
-●	Dynamische Änderung der Bedingungen
-●	Vielzahl an Kombinationen von Eigenschaften, Fähigkeiten, Strategien
-●	Open World PvP und PvE
+ ●	Herausbildung verschiedener Schwärme - Spieler muss sich entscheiden
+
+ ●	Nachahmung des natürlichen Evolutionsprozess mit wissenschafl. Präzision
+
+ ●	Dynamische Änderung der Bedingungen
+
+ ●	Vielzahl an Kombinationen von Eigenschaften, Fähigkeiten, Strategien
+
+ ●	Open World PvP und PvE
+
 
 #### Vergleichbare Produkte ####
-●	Spore
-●	Plague Inc.
+ ●	Spore
+
+ ●	Plague Inc.
+
