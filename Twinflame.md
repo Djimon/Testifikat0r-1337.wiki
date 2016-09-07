@@ -9,3 +9,17 @@ Als Markt-test ein mobile-clicker-gamer mit selber story
 
 zunächst in 2D umsetzen und gucken wie es ankommt,
 dann mit experten in 3D und schön!
+
+### Namens-Fundus ###
+
+ - Oberwelt: Aliquis  (lat. aliquid: andersartig)
+ - Unterwelt: Damion (lat. daimonion: Schicksalsmacht)
+
+ - Held: Pahlanx, Nephalim, blabla...
+
+ - Phantasmen-Gegner: 
+     - Damosma, Damosmen
+     - 
+ - Wurm-Turret-Gegner.
+     - Wyvern
+
