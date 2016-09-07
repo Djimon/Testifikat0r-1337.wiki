@@ -23,3 +23,7 @@
  - Items, die energiesammeln beschleunigen
  - Items zum Ändern des Elements (Feuer>Eis>Luft>Wasser>Feuer): kosten, ++ je Änderung + level
  - virtuelle Fallen, Turrets als DPS
+
+### Skizzen ###
+
+[Skizzen](https://github.com/Djimon/Testifikat0r-1337/blob/master/Img/Clickergame.pdf)
