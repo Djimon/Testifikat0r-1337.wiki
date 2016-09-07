@@ -5,6 +5,7 @@
     - [GamePlay](https://github.com/Djimon/Testifikat0r-1337/wiki/Growth-Gameplay)
     - [Art](https://github.com/Djimon/Testifikat0r-1337/wiki/Growth-Art)
  - [Twinflame (Arbeitstitel)](https://github.com/Djimon/Testifikat0r-1337/wiki/Twinflame)
+    - [Mini-Game](https://github.com/Djimon/Testifikat0r-1337/wiki/Twinflame-Minigame)
     - [Story](https://github.com/Djimon/Testifikat0r-1337/wiki/Twinflame-Story)
     - [GamePlay](https://github.com/Djimon/Testifikat0r-1337/wiki/Twinflame-Gameplay)
     - [Art](https://github.com/Djimon/Testifikat0r-1337/wiki/Twinflame-Art)
