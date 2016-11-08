@@ -6,7 +6,7 @@
 Wieder das bekannte TwinFlame-Setting:
 Licht und Schatten, als die 2 rivalisierenden Fraktionen.
  
-# der Tisch #
+# Der Tisch #
 
 Der Spieltisch besteht aus 2 vom Aufbau her spiegelgleichen Seiten.
 das Spielfeld (jeder Seite) ist unterteilt in 3 Regionen
@@ -17,10 +17,10 @@ zusätzlich gibt es einen Bereich, in denen Feldkarten gespielt werden dürfen (
 Am Rand des Tisches werden Avatar und aktuelles Leben des Spielers angezeigt.
  
 
- Bild folgt...
+##### Bild folgt... #####
 
 
-# das Karten-Deck #
+# Das Karten-Deck #
 Ein Deck bezeichnet einen zusammengestellt Stapel aus mehreren Karten.
 Ein Deck muss midnestens 20 Karten besitzen, maximal 30 Karten.
 Der Spieler kann sein Deck aus den ihm in seinem Vorrat zur Verfügung stehenden Karten zusammenstellen
