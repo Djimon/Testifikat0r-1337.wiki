@@ -1,8 +1,12 @@
-#### Allgemeines ####
+# Allgemeines #
  - klassisches CardGame (1v1)
  - angelehnt an Gwent und Hearthstone
+
+### Set/Setting ###
+Wieder das bekannte TwinFlame-Setting:
+Licht und Schatten, als die 2 rivalisierenden Fraktionen.
  
-#### der Tisch ####
+# der Tisch #
 
 Der Spieltisch besteht aus 2 vom Aufbau her spiegelgleichen Seiten.
 das Spielfeld (jeder Seite) ist unterteilt in 3 Regionen
@@ -16,7 +20,7 @@ Am Rand des Tisches werden Avatar und aktuelles Leben des Spielers angezeigt.
  Bild folgt...
 
 
-#### das Karten-Deck ####
+# das Karten-Deck #
 Ein Deck bezeichnet einen zusammengestellt Stapel aus mehreren Karten.
 Ein Deck muss midnestens 20 Karten besitzen, maximal 30 Karten.
 Der Spieler kann sein Deck aus den ihm in seinem Vorrat zur Verfügung stehenden Karten zusammenstellen
@@ -25,48 +29,48 @@ Der Rest kann durch beliebige Fraktionskarten aufgefüllt werden.
 Sind Karten merhfach verfügbar, dürfen sie auch mehrfach im Deck vorkommen.
 
 ## Kartenarten ##
-# Standart-Karten #
+#### Standart-Karten ####
 Dies sind gewöhnliche Karten, die jeder mind einmal in seinem Kartenvorrat hat.
 Die gleiche Standartkarte kann bis zu 4 mal im Vorrat vorkommen.
 
-# Premium-Karten #
+#### Premium-Karten ####
 Dies sind seltenere Karten, die man im Laufe des Spiels erhält und meist stärker sind als gewöhnliche Karten.
 die gleiche Premiumkarte kann bis zu 2 mal im Vorrat vorkommen
 
-# Elite-Karten #
+#### Elite-Karten ####
 Eine Elitekarten ist einmalig und hat besondere Fähigkeiten, die jederzeit während eines Spiels eingesetzt werden können. In Jedem Deck ist nur 1 Elitekarte enthalten.
 Jede Fraktion hat eine Standart-Elite-Karte die jeder Spieler zu Beginn besitzt.
 weitere Elite-Karten werden für besondere Leistungen freigeschaltet.
 
 ## Kartentypen ##
 
-# Eventkarten #
+#### Eventkarten ####
 Eventkarten lösen Aktionen, Buffs/Debuffs, etc. aus und verschwinden auf dem Ablagestabel,s obald sie gespielt wurden.
 Sie benötigen keinen freien Slot auf dem Spielfeld.
 
-# Frontlane-Karten #
+#### Frontlane-Karten ####
 Dies sind Karten, die nur in der Frontlane gespielt werden dürfen.
 Das umfasst Melee, Block- und Fallenkarten
 
-# Backlane-karten  #
+#### Backlane-karten  ####
 Das Sind Karten, die nur in der Backlane gespielt werden dürfen.
 Das umfasst Range-, Buff- und Fallenkarten.
 
-# Feldkarten #
+#### Feldkarten ####
 Feldkarten beeinflussen global das Spielfeld. Das heißt die jeweiligen Buffs oder Debuffs der Feldkarte
 wirkt sich auf beide Seiten des Spielfeldes aus.
 Hier werden Terrainkarten und Atmospherenkarten unterschieden.
 
-#### Das Spiel ####
+# Das Spiel #
 
-## Start ##
+### Start ###
 
 Jeder Spieler bekommt sein Deck Karten (druchgemischt).
 Jeder bekommt die 12 obersten Karten aus seinem Deck auf die Hand 
 und legt 3 davon (keine Falle) verdeckt ins Spielfeld.
 Danach werden die Karten automatische aufgedeckt und die Spieler haben abwechslend 1 Angriff frei.
 
-## Spielzyklus ##
+### Spielzyklus ###
 
 Jede Runde kann der Spieler:
  - 1 Karte legen/ausspielen
@@ -75,7 +79,7 @@ Jede Runde kann der Spieler:
  - seine EliteFähigkeit verwenden (1 mal je Spiel)
  - nichts tun (=passen) oder aufgeben
 
-## Angriff ##
+### Angriff ###
 
 Beim Angriff wählt der Spieler zunächst die Karte, mit der er angreifen möchte
 und als nächstes die gegnerische Karte, die er angreifen möchte.
@@ -83,20 +87,20 @@ Ist die aktuelle Angriffspunktzahl(AP) der eigenen Karte höher als die der gegn
 Ist die Karte des Gegners aus dem Spiel. Ist die AP der gegnerischen karte höher, ist die eigene Karte aus dem Spiel.
 Bei Gleichstand der AP sind beide Karten aus dem Spiel.
 
-## Block ##
+### Block ###
 
 Es gibt Blockkarten. Diese gehen automatisch in den Kampf, wenn der Gegner angreift.
 und schützt so andere karten. eine Blockkarte kann selber nicht angreifen.
 Hat der Gegner eine Blockkarte auf dem Feld, kann man beim Angriff keine andere karte auswählen
 und muss zuerst die Blockkarte angreifen.
 
-## Fallen ##
+### Fallen ###
 
 Fallenkarten werden immer verdeckt gespielt und lösen selbstständig aus,
 wenn die Aktivierungsbedinung erfüllt ist. Der Gegner sieht, wenn eine Fallenkarte gespielt wurde,
 kann aber nciht sehen welche.
 
-## Karteneffekte ##
+### Karteneffekte ###
 
 Einige Karten haben zusätzliche Effekte.
 es gibt passive Effekte, die solange aktiv sind, wie die Karte auf dem Feld liegt 
@@ -104,7 +108,7 @@ und es gibt aktive Effekt, die vom Spieler auszulösen sind.
 Entweder einmalig, beim ausspielen der Karte, oder jede Runde.
 z.B: - jede Runde eine Karte Buffen, oder beim ausspielen eine gegnerische Karte zerstören
 
-## Buffs/Debuffs ##
+### Buffs/Debuffs ###
 
 Als Buff verstehet man eine Verstärkung einer oder mehrerer Karten
 Der Debuff bezeichnet die Schwächung einer oder mehrerer Karten
