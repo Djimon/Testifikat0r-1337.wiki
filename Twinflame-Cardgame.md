@@ -75,7 +75,7 @@ Danach werden die Karten automatische aufgedeckt und die Spieler haben abwechsle
 Jede Runde kann der Spieler:
  - 1 Karte legen/ausspielen
  - Karteneffekte ausspielen
- - x Angriffe ausführen (x abhängig von Attack-Points)
+ - x Angriffe ausführen (standart: x = 1, kann durch Karten erhöht werden)
  - seine EliteFähigkeit verwenden (1 mal je Spiel)
  - nichts tun (=passen) oder aufgeben
 
